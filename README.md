@@ -7,7 +7,7 @@
 
 <br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cameron-ahmed0928)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cameronahmed/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:cameron.tech.ai@gmail.com)
 
 </div>
@@ -230,7 +230,7 @@ Today I build **LLM agents and RAG pipelines** with **LangGraph, LlamaIndex, Ope
 Building something with LLMs, agents, or RAG? I'm always happy to talk shop.
 
 [![Email](https://img.shields.io/badge/-cameron.tech.ai@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cameron.tech.ai@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cameron-ahmed0928)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cameronahmed/)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CameronAiArchitect)
 
 📍 **Toronto, ON** &nbsp;•&nbsp; 🕘 **Eastern Time (ET)** &nbsp;•&nbsp; ⚡ **Replies within 24 hours**
